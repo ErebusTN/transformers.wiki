@@ -237,12 +237,9 @@ pytest tests/models/thl_150/ --cov=transformers.models.thl_150
 For commercial use: [Contact mouhebga62@gmail.com](mailto:mouhebga62@gmail.com)
 
 ---
+<center>
 
-<div align="center">
-  <h3>📚 Additional Resources</h3>
-  <p>
-    <a href="ARCHITECTURE.md">Architecture Deep Dive</a> •
-    <a href="OPTIMIZATION.md">Performance Guide</a> •
-    <a href="ROADMAP.md">Development Roadmap</a>
-  </p>
-</div>
+## 📜 License
+[EGen License v0.1](https://huggingface.co/ErebusTN/EGen_V1/blob/main/LICENSE.md) |
+ [Contact for commercial use](mailto:mouhebga62@gmail.com)
+</center>
